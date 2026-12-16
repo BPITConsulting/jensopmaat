@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="nl-BE" data-theme="licht">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jens op maat — Schrijnwerkerij &amp; maatwerk in hout</title>
+  <meta name="description" content="Jens op maat: jonge, gedreven schrijnwerker voor keukens, kasten, dressings, trappen, deuren en ander maatwerk in hout. Bekijk de realisaties en vraag vrijblijvend een offerte aan.">
+  <meta name="theme-color" content="#2b2118">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Jens op maat — Schrijnwerkerij &amp; maatwerk">
+  <meta property="og:description" content="Maatwerk in hout, met zorg ontworpen en vakkundig geplaatst.">
+  <meta property="og:image" content="assets/img/logo.svg">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <script>
+    // Thema vóór de eerste render zetten om flikkeren te vermijden.
+    (function () {
+      try {
+        var t = localStorage.getItem("thema");
+        if (!t) t = matchMedia("(prefers-color-scheme: dark)").matches ? "donker" : "licht";
+        document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#inhoud">Naar de inhoud</a>
+
+  <header class="site-header" data-header>
+    <div class="container site-header__inner">
+      <a href="#top" class="brand" aria-label="Jens op maat — naar boven">
+        <img src="assets/img/logo.svg" alt="" class="brand__logo" width="40" height="40">
+        <span class="brand__name">Jens <em>op maat</em></span>
+      </a>
+
+      <nav class="nav" aria-label="Hoofdnavigatie">
+        <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" data-nav-toggle>
+          <span class="visually-hidden">Menu</span>
+          <span class="nav__burger" aria-hidden="true"></span>
+        </button>
+        <ul class="nav__menu" id="nav-menu" data-nav-menu>
+          <li><a href="#realisaties">Realisaties</a></li>
+          <li><a href="#diensten">Diensten</a></li>
+          <li><a href="#werkwijze">Werkwijze</a></li>
+          <li><a href="#over">Over Jens</a></li>
+          <li><a href="#contact" class="btn btn--primary btn--sm">Offerte aanvragen</a></li>
+        </ul>
+      </nav>
+
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Wissel tussen licht en donker thema">
+        <svg class="icon icon--sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="icon icon--moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="inhoud">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="container hero__grid">
+        <div class="hero__text">
+          <p class="eyebrow">Schrijnwerkerij &amp; interieurmaatwerk</p>
+          <h1 class="hero__title">Hout dat past.<br><span>Tot op de millimeter.</span></h1>
+          <p class="hero__lead">
+            Ik ben Jens — jonge, gedreven schrijnwerker. Ik ontwerp, maak en plaats maatwerk in hout:
+            van keukens en dressings tot trappen, deuren en dat ene meubel waar niets standaard aan is.
+          </p>
+          <div class="hero__actions">
+            <a href="#realisaties" class="btn btn--primary">Bekijk realisaties</a>
+            <a href="#contact" class="btn btn--ghost">Vraag een offerte</a>
+          </div>
+          <ul class="hero__facts" aria-label="Kort">
+            <li><strong>100%</strong><span>maatwerk</span></li>
+            <li><strong>Van A tot Z</strong><span>ontwerp, productie &amp; plaatsing</span></li>
+            <li><strong>Persoonlijk</strong><span>één aanspreekpunt</span></li>
+          </ul>
+        </div>
+        <div class="hero__visual" aria-hidden="true">
+          <div class="hero__card hero__card--a"></div>
+          <div class="hero__card hero__card--b"></div>
+          <div class="hero__badge">
+            <img src="assets/img/logo.svg" alt="" width="72" height="72">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- REALISATIES -->
+    <section class="section" id="realisaties" aria-labelledby="realisaties-titel">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Portfolio</p>
+          <h2 id="realisaties-titel" class="section__title">Realisaties</h2>
+          <p class="section__lead">Een greep uit recente projecten. Filter per type om snel te vinden wat je zoekt.</p>
+        </div>
+
+        <div class="filters" role="toolbar" aria-label="Filter realisaties" data-filters></div>
+
+        <ul class="projects" data-projects aria-live="polite"></ul>
+
+        <div class="projects__more">
+          <a class="btn btn--ghost" href="https://www.instagram.com/jensopmaat/" target="_blank" rel="noopener">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"/></svg>
+            Meer op Instagram — @jensopmaat
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- DIENSTEN -->
+    <section class="section section--card" id="diensten" aria-labelledby="diensten-titel">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Wat ik doe</p>
+          <h2 id="diensten-titel" class="section__title">Diensten</h2>
+        </div>
+        <ul class="services">
+          <li class="service">
+            <svg class="service__icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M9 4v16"/></svg>
+            <h3>Keukens</h3>
+            <p>Volledig op maat ontworpen keukens, afgestemd op jouw ruimte, gewoontes en budget.</p>
+          </li>
+          <li class="service">
+            <svg class="service__icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M12 3v18M10 12h.01M14 12h.01"/></svg>
+            <h3>Kasten &amp; dressings</h3>
+            <p>Inbouwkasten, dressings en opbergoplossingen die elke hoek en schuine wand benutten.</p>
+          </li>
+          <li class="service">
+            <svg class="service__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4v-4h4v-4h4V8h4"/></svg>
+            <h3>Trappen</h3>
+            <p>Houten trappen en trapbekledingen: robuust, veilig en een blikvanger in huis.</p>
+          </li>
+          <li class="service">
+            <svg class="service__icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="1"/><path d="M15 12h.01"/></svg>
+            <h3>Binnendeuren</h3>
+            <p>Deuren, schuifdeuren en wandbekleding die naadloos aansluiten op je interieur.</p>
+          </li>
+          <li class="service">
+            <svg class="service__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11h16v4a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4v-4zM6 11V5a2 2 0 0 1 4 0"/></svg>
+            <h3>Badkamermeubels</h3>
+            <p>Vochtbestendig maatwerk voor badkamer en toilet, strak afgewerkt.</p>
+          </li>
+          <li class="service">
+            <svg class="service__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg>
+            <h3>Meubels &amp; projecten op maat</h3>
+            <p>Tafels, tv-meubels, bureaus of een idee dat nog vorm moet krijgen — vraag het gerust.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- WERKWIJZE -->
+    <section class="section" id="werkwijze" aria-labelledby="werkwijze-titel">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Hoe het werkt</p>
+          <h2 id="werkwijze-titel" class="section__title">Van idee tot plaatsing</h2>
+        </div>
+        <ol class="steps">
+          <li class="step">
+            <span class="step__nr" aria-hidden="true">01</span>
+            <h3>Kennismaking</h3>
+            <p>We bespreken je wensen, stijl en budget — bij jou thuis of telefonisch.</p>
+          </li>
+          <li class="step">
+            <span class="step__nr" aria-hidden="true">02</span>
+            <h3>Opmeting &amp; ontwerp</h3>
+            <p>Ik meet alles nauwkeurig op en werk een ontwerp en duidelijke offerte uit.</p>
+          </li>
+          <li class="step">
+            <span class="step__nr" aria-hidden="true">03</span>
+            <h3>Productie</h3>
+            <p>Je project wordt met zorg gemaakt in het atelier, met kwalitatieve materialen.</p>
+          </li>
+          <li class="step">
+            <span class="step__nr" aria-hidden="true">04</span>
+            <h3>Plaatsing</h3>
+            <p>Vakkundige plaatsing en nette afwerking. Pas als jij tevreden bent, is het af.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- OVER -->
+    <section class="section section--inverse" id="over" aria-labelledby="over-titel">
+      <div class="container about">
+        <div class="about__media" aria-hidden="true">
+          <img src="assets/img/logo.svg" alt="" width="220" height="220">
+        </div>
+        <div class="about__text">
+          <p class="eyebrow">Over Jens</p>
+          <h2 id="over-titel" class="section__title">Jong, ambitieus en verliefd op het vak</h2>
+          <p>
+            Jens op maat is de schrijnwerkerij van Jens: een jonge vakman met een scherp oog voor detail
+            en een grote liefde voor hout. Elk project is uniek, en zo behandel ik het ook — van de eerste
+            schets tot de laatste schroef.
+          </p>
+          <p>
+            Je hebt één aanspreekpunt, korte communicatielijnen en de garantie dat je project wordt gemaakt
+            door iemand die er écht trots op wil zijn.
+          </p>
+          <a href="#contact" class="btn btn--primary">Laten we kennismaken</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact" aria-labelledby="contact-titel">
+      <div class="container contact">
+        <div class="contact__intro">
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-titel" class="section__title">Vertel me over je project</h2>
+          <p class="section__lead">
+            Vul het formulier in en ik neem zo snel mogelijk contact met je op voor een vrijblijvend gesprek.
+          </p>
+          <ul class="contact__list">
+            <li>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+              <a href="mailto:info@jensopmaat.be" data-config="email">info@jensopmaat.be</a>
+            </li>
+            <li>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg>
+              <a href="https://www.instagram.com/jensopmaat/" target="_blank" rel="noopener">@jensopmaat</a>
+            </li>
+          </ul>
+        </div>
+
+        <form class="form" data-contact-form novalidate
+              action="https://formspree.io/f/JOUW_FORM_ID" method="POST">
+          <div class="form__row">
+            <div class="field">
+              <label for="naam">Naam <span aria-hidden="true">*</span></label>
+              <input id="naam" name="naam" type="text" autocomplete="name" required>
+              <p class="field__error" id="naam-fout" hidden></p>
+            </div>
+            <div class="field">
+              <label for="gemeente">Gemeente</label>
+              <input id="gemeente" name="gemeente" type="text" autocomplete="address-level2">
+            </div>
+          </div>
+          <div class="form__row">
+            <div class="field">
+              <label for="email">E-mailadres <span aria-hidden="true">*</span></label>
+              <input id="email" name="email" type="email" autocomplete="email" required>
+              <p class="field__error" id="email-fout" hidden></p>
+            </div>
+            <div class="field">
+              <label for="telefoon">Telefoon</label>
+              <input id="telefoon" name="telefoon" type="tel" autocomplete="tel">
+            </div>
+          </div>
+          <div class="field">
+            <label for="type">Type project</label>
+            <select id="type" name="type">
+              <option value="">Maak een keuze…</option>
+              <option>Keuken</option>
+              <option>Kast of dressing</option>
+              <option>Trap</option>
+              <option>Binnendeuren</option>
+              <option>Badkamermeubel</option>
+              <option>Meubel op maat</option>
+              <option>Iets anders</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="bericht">Je bericht <span aria-hidden="true">*</span></label>
+            <textarea id="bericht" name="bericht" rows="5" required placeholder="Beschrijf kort je project, afmetingen, timing…"></textarea>
+            <p class="field__error" id="bericht-fout" hidden></p>
+          </div>
+          <!-- Honeypot tegen spam: moet leeg blijven -->
+          <div class="visually-hidden" aria-hidden="true">
+            <label for="website">Website</label>
+            <input id="website" name="_gotcha" type="text" tabindex="-1" autocomplete="off">
+          </div>
+          <div class="field field--check">
+            <input id="akkoord" name="akkoord" type="checkbox" required>
+            <label for="akkoord">Ik ga akkoord dat mijn gegevens gebruikt worden om mijn aanvraag te beantwoorden. <span aria-hidden="true">*</span></label>
+            <p class="field__error" id="akkoord-fout" hidden></p>
+          </div>
+          <button type="submit" class="btn btn--primary btn--block" data-submit>Verstuur aanvraag</button>
+          <p class="form__status" role="status" aria-live="polite" data-form-status></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div class="brand brand--footer">
+        <img src="assets/img/logo.svg" alt="" class="brand__logo" width="32" height="32">
+        <span class="brand__name">Jens <em>op maat</em></span>
+      </div>
+      <p>&copy; <span data-year></span> Jens op maat — schrijnwerkerij &amp; maatwerk in hout</p>
+      <a href="https://www.instagram.com/jensopmaat/" target="_blank" rel="noopener">Instagram</a>
+    </div>
+  </footer>
+
+  <!-- Lightbox voor projectdetails -->
+  <dialog class="lightbox" data-lightbox aria-labelledby="lightbox-titel">
+    <button class="lightbox__close" type="button" data-lightbox-close aria-label="Sluiten">&times;</button>
+    <div class="lightbox__media" data-lightbox-media></div>
+    <div class="lightbox__body">
+      <p class="eyebrow" data-lightbox-cat></p>
+      <h3 id="lightbox-titel" data-lightbox-title></h3>
+      <p data-lightbox-text></p>
+    </div>
+  </dialog>
+
+  <script src="assets/js/projecten.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
