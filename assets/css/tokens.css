@@ -1,0 +1,122 @@
+/* ==========================================================================
+   Jens op maat — tokenlaag
+   Opgebouwd volgens de principes van Astryx (Meta's open-source design system):
+   - het systeem bepaalt gedrag, toegankelijkheid en kwaliteit;
+   - het thema bepaalt enkel hoe het eruitziet, via design tokens
+     (kleur, typografie, spacing, radius, schaduw, motion);
+   - componenten gebruiken uitsluitend semantische tokens, nooit ruwe waarden.
+   Een ander uiterlijk? Pas enkel dit bestand aan.
+   Tokennamen volgen de Astryx-conventie (--color-background-*, --radius-inner/
+   element/container, --shadow-low/med/high, --spacing-N).
+   ========================================================================== */
+
+:root,
+[data-theme="licht"] {
+  color-scheme: light;
+
+  /* --- Ruwe palet (enkel hier gebruiken) ------------------------------- */
+  --hout-50: #faf7f2;
+  --hout-100: #f3ede3;
+  --hout-200: #e6dccb;
+  --hout-300: #d2c1a4;
+  --hout-500: #a67c4e;
+  --hout-600: #8b5e34;
+  --hout-700: #6b4626;
+  --hout-900: #2b2118;
+  --zwart: #171310;
+
+  /* --- Semantische kleurtokens ---------------------------------------- */
+  --color-background-body: var(--hout-50);
+  --color-background-surface: #ffffff;
+  --color-background-card: var(--hout-100);
+  --color-background-inverse: var(--zwart);
+  --color-text-primary: var(--hout-900);
+  --color-text-secondary: #5e5246;
+  --color-text-inverse: var(--hout-50);
+  --color-text-on-accent: #ffffff;
+  --color-accent: var(--hout-600);
+  --color-accent-hover: var(--hout-700);
+  --color-accent-subtle: #f1e4d3;
+  --color-border: var(--hout-200);
+  --color-border-emphasized: var(--hout-300);
+  --color-focus: #1f6feb;
+  --color-success: #2f7a4b;
+  --color-error: #b3261e;
+
+  /* --- Typografie: modulaire schaal (basis 16, ratio 1.25) ------------ */
+  --font-family-body: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-family-display: ui-serif, "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  --font-size-sm: 0.875rem;
+  --font-size-base: 1rem;
+  --font-size-md: 1.25rem;
+  --font-size-lg: clamp(1.4rem, 1.1rem + 1vw, 1.75rem);
+  --font-size-xl: clamp(2rem, 1.4rem + 2.4vw, 3rem);
+  --font-size-2xl: clamp(2.6rem, 1.6rem + 4.6vw, 5.25rem);
+  --font-weight-regular: 400;
+  --font-weight-medium: 550;
+  --font-weight-bold: 700;
+  --line-height-tight: 1.08;
+  --line-height-body: 1.6;
+
+  /* --- Spacing: basiseenheid 4px (--spacing-4 = 16px) ------------------ */
+  --spacing-1: 0.25rem;
+  --spacing-2: 0.5rem;
+  --spacing-3: 0.75rem;
+  --spacing-4: 1rem;
+  --spacing-6: 1.5rem;
+  --spacing-8: 2rem;
+  --spacing-12: 3rem;
+  --spacing-16: 4rem;
+  --spacing-24: 6rem;
+  --spacing-section: clamp(4rem, 3rem + 5vw, 8rem);
+
+  /* --- Radius: inner < element < container ----------------------------- */
+  --radius-inner: 6px;
+  --radius-element: 10px;
+  --radius-container: 18px;
+  --radius-pill: 999px;
+
+  /* --- Schaduw ---------------------------------------------------------- */
+  --shadow-low: 0 1px 2px rgb(43 33 24 / 0.06), 0 1px 1px rgb(43 33 24 / 0.04);
+  --shadow-med: 0 6px 18px -6px rgb(43 33 24 / 0.16);
+  --shadow-high: 0 24px 48px -16px rgb(43 33 24 / 0.28);
+
+  /* --- Motion ----------------------------------------------------------- */
+  --motion-duration-fast: 175ms;
+  --motion-duration-medium: 410ms;
+  --motion-easing: cubic-bezier(0.2, 0.7, 0.2, 1);
+
+  /* --- Layout ----------------------------------------------------------- */
+  --layout-max-width: 1200px;
+  --layout-gutter: clamp(1.25rem, 0.8rem + 2vw, 2.5rem);
+}
+
+[data-theme="donker"] {
+  color-scheme: dark;
+  --color-background-body: #14110e;
+  --color-background-surface: #1c1814;
+  --color-background-card: #241f1a;
+  --color-background-inverse: #f3ede3;
+  --color-text-primary: #f3ede3;
+  --color-text-secondary: #bfb2a2;
+  --color-text-inverse: #171310;
+  --color-accent: #d29a5c;
+  --color-accent-hover: #e2b07a;
+  --color-accent-subtle: #33271c;
+  --color-text-on-accent: #171310;
+  --color-border: #342c24;
+  --color-border-emphasized: #4a3f33;
+  --color-focus: #6ea8fe;
+  --color-success: #6cc28d;
+  --color-error: #f2918a;
+  --shadow-low: 0 1px 2px rgb(0 0 0 / 0.4);
+  --shadow-med: 0 6px 18px -6px rgb(0 0 0 / 0.5);
+  --shadow-high: 0 24px 48px -16px rgb(0 0 0 / 0.6);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --motion-duration-fast: 0ms;
+    --motion-duration-medium: 0ms;
+  }
+}
