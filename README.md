@@ -1,6 +1,6 @@
 # Jens op maat — website
 
-Website voor **Jens op maat**, schrijnwerkerij en maatwerk in hout
+Website voor **Jens op maat**, timmer- en schrijnwerk op maat
 ([Instagram @jensopmaat](https://www.instagram.com/jensopmaat/)).
 
 Doel: zichtbaarheid en een helder overzicht van de realisaties, met een contactformulier voor aanvragen.
@@ -15,7 +15,7 @@ assets/css/tokens.css    design tokens: kleur, typografie, spacing, radius, scha
 assets/css/main.css      componenten (gebruiken enkel tokens)
 assets/js/projecten.js   ← HIER beheer je de realisaties
 assets/js/main.js        filters, lightbox, thema, formulier
-assets/img/logo.svg      logo (tijdelijk — vervangen door het echte)
+assets/img/logo*.svg     logo (donker + wit), beeldmerk (boomschijf), favicon, og-image.png
 assets/img/projecten/    projectfoto's
 ```
 
@@ -34,8 +34,10 @@ Het ontwerp volgt de principes van [Astryx](https://astryx.atmeta.com/), het ope
 ## Aanpassen
 
 ### Logo
-Vervang `assets/img/logo.svg` (en `favicon.svg`) door het echte logo. Is het een PNG/JPG, zet het bv. in
-`assets/img/logo.png` en vervang in `index.html` overal `logo.svg` door `logo.png`.
+Het logo is als vector nagetekend op basis van het Instagram-logo (lettertype URW Gothic, omgezet naar paden),
+zodat het scherp blijft op elk formaat. Er zijn varianten voor licht en donker thema (`logo.svg`, `logo-wit.svg`)
+en een los beeldmerk met de boomschijf (`beeldmerk*.svg`), dat ook als favicon dient.
+Heb je het originele vectorbestand van de ontwerper, vervang dan deze bestanden met dezelfde namen.
 
 ### Realisaties toevoegen
 1. Zet de foto in `assets/img/projecten/` (liefst ±1600px breed, JPG/WebP, < 400 KB).
