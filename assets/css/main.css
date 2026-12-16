@@ -105,9 +105,12 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .site-header__inner { display: flex; align-items: center; gap: var(--spacing-4); min-height: 4.25rem; }
 
 .brand { display: inline-flex; align-items: center; gap: var(--spacing-3); text-decoration: none; margin-right: auto; }
-.brand__logo { width: 40px; height: 40px; border-radius: 50%; }
-.brand__name { font-family: var(--font-family-display); font-size: var(--font-size-md); font-weight: var(--font-weight-bold); letter-spacing: -0.01em; }
-.brand__name em { font-style: italic; font-weight: var(--font-weight-regular); color: var(--color-accent); }
+.brand__logo { height: 50px; width: auto; }
+
+/* Logo-varianten per thema */
+.logo--donker { display: none; }
+[data-theme="donker"] .logo--licht { display: none; }
+[data-theme="donker"] .logo--donker { display: block; }
 
 .nav__menu { display: flex; align-items: center; gap: var(--spacing-6); }
 .nav__menu a:not(.btn) {
@@ -193,7 +196,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   width: 104px; height: 104px; border-radius: 50%;
   background: var(--color-background-surface); box-shadow: var(--shadow-med);
 }
-.hero__badge img { border-radius: 50%; }
+.hero__badge img { width: 64px; height: 64px; }
 
 @media (max-width: 860px) {
   .hero__grid { grid-template-columns: 1fr; }
@@ -301,7 +304,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   border-radius: var(--radius-container);
   background: var(--wood-noot);
 }
-.about__media img { width: 55%; height: auto; border-radius: 50%; box-shadow: var(--shadow-high); }
+.about__media img { width: 72%; height: auto; filter: drop-shadow(0 2px 6px rgb(0 0 0 / 0.35)); }
 .about__text p { opacity: 0.82; font-size: var(--font-size-md); max-width: 38rem; }
 .about__text .btn { margin-top: var(--spacing-4); }
 @media (max-width: 860px) { .about { grid-template-columns: 1fr; gap: var(--spacing-8); } .about__media { max-width: 360px; } }
@@ -361,8 +364,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .site-footer__inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--spacing-4); }
 .site-footer p { margin: 0; }
 .brand--footer { margin-right: 0; color: var(--color-text-primary); }
-.brand--footer .brand__logo { width: 32px; height: 32px; }
-.brand--footer .brand__name { font-size: var(--font-size-base); }
+.brand--footer .brand__logo { height: 44px; }
 
 /* ---------- Lightbox ---------- */
 .lightbox {
