@@ -67,3 +67,8 @@ Open daarna http://localhost:8000.
 Een GitHub Actions-workflow (`.github/workflows/pages.yml`) publiceert de site op GitHub Pages bij elke push naar
 `main`. Activeer in de repo-instellingen: *Settings → Pages → Source: GitHub Actions*. Een eigen domein
 (bv. `jensopmaat.be`) kan daar ook ingesteld worden. Netlify of Cloudflare Pages werken eveneens (map `.` publiceren).
+
+### Cache: versienummer verhogen
+In `index.html` hebben de links naar CSS, JavaScript en afbeeldingen een versienummer (`?v=…`). Pas je zo'n bestand
+aan, verhoog dan dat nummer (overal hetzelfde, bv. de datum). Anders kunnen bezoekers tot 10 minuten de oude
+versie uit hun cache blijven zien, of een mix van oud en nieuw.
