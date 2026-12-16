@@ -10,8 +10,8 @@
    - foto:      pad naar een foto, bv. "assets/img/projecten/keuken-eik.jpg"
                 Leeg laten = er wordt een houtstructuur als placeholder getoond.
 
-   De projecten hieronder zijn VOORBEELDEN: vervang ze door echte realisaties
-   (bv. de foto's van Instagram @jensopmaat).
+   Foto's komen van Instagram @jensopmaat. Hogere resolutie (originele foto's
+   van gsm of camera) geeft een scherper resultaat: vervang gewoon het bestand.
    ========================================================================== */
 
 window.CATEGORIEEN = [
@@ -21,71 +21,56 @@ window.CATEGORIEEN = [
   "Deuren",
   "Badkamer",
   "Meubels",
+  "Timmerwerk",
 ];
 
 window.PROJECTEN = [
   {
-    titel: "Keuken in eiken fineer",
-    categorie: "Keukens",
+    titel: "Tuintafel met houten blad",
+    categorie: "Meubels",
     plaats: "",
-    jaar: "2026",
-    tekst: "Greeploze keuken met eiken fronten, hoge kolomkasten en een geïntegreerde ontbijtbar.",
-    foto: "",
+    jaar: "",
+    tekst: "Lange buitentafel voor het terras, met een blad in warm hout op een slank metalen onderstel.",
+    foto: "assets/img/projecten/tuintafel.jpg",
   },
   {
-    titel: "Dressing onder schuin dak",
-    categorie: "Kasten & dressings",
+    titel: "Plantenbak met zitbank",
+    categorie: "Timmerwerk",
     plaats: "",
-    jaar: "2026",
-    tekst: "Inloopdressing die perfect de dakhelling volgt, met lades, schoenenrekken en led-verlichting.",
-    foto: "",
+    jaar: "",
+    tekst: "Verhoogde plantenbak in de tuin, bekleed met hout en afgewerkt met een geïntegreerde zitbank.",
+    foto: "assets/img/projecten/plantenbak-zitbank.jpg",
   },
   {
-    titel: "Zwevende trap",
+    titel: "Berging met verticale latten",
+    categorie: "Timmerwerk",
+    plaats: "",
+    jaar: "",
+    tekst: "Bergruimte onder de overkapping, volledig bekleed met verticale houten latten en verdekte deuren.",
+    foto: "assets/img/projecten/berging-latten.jpg",
+  },
+  {
+    titel: "Trap in opbouw",
     categorie: "Trappen",
     plaats: "",
-    jaar: "2025",
-    tekst: "Massief eiken treden, onzichtbaar verankerd in de muur, afgewerkt met hardwax-olie.",
-    foto: "",
+    jaar: "",
+    tekst: "Een nieuwe trap tegen een muur in gevelsteen, tijdens de plaatsing.",
+    foto: "assets/img/projecten/trap.jpg",
   },
   {
-    titel: "Tv-wand met verborgen opberging",
+    titel: "Tafel op maat",
     categorie: "Meubels",
     plaats: "",
-    jaar: "2025",
-    tekst: "Strakke tv-wand met push-to-open deurtjes en open nissen in contrasterend notelaar.",
-    foto: "",
+    jaar: "",
+    tekst: "Strakke tafel met een stevig blad en rechte poten, gemaakt op de gewenste afmetingen.",
+    foto: "assets/img/projecten/tafel.jpg",
   },
   {
-    titel: "Badkamermeubel in mat lak",
-    categorie: "Badkamer",
-    plaats: "",
-    jaar: "2025",
-    tekst: "Hangend badkamermeubel met dubbele lavabo en spiegelkast op maat.",
-    foto: "",
-  },
-  {
-    titel: "Schuifdeur met lattenstructuur",
-    categorie: "Deuren",
-    plaats: "",
-    jaar: "2025",
-    tekst: "Plafondhoge schuifdeur met verticale latten als scheiding tussen keuken en living.",
-    foto: "",
-  },
-  {
-    titel: "Inbouwkast in de hal",
-    categorie: "Kasten & dressings",
-    plaats: "",
-    jaar: "2024",
-    tekst: "Vestiairekast tot aan het plafond, met zitbank en schoenenlade.",
-    foto: "",
-  },
-  {
-    titel: "Eettafel in massief eik",
+    titel: "Ronde eettafel",
     categorie: "Meubels",
     plaats: "",
-    jaar: "2024",
-    tekst: "Robuuste tafel voor 8 personen met stalen onderstel en afgeronde randen.",
-    foto: "",
+    jaar: "",
+    tekst: "Ronde eettafel met een blauw blad en rode poten: een speels kleuraccent in de eetkamer.",
+    foto: "assets/img/projecten/ronde-eettafel.jpg",
   },
 ];

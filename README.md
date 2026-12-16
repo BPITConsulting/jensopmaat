@@ -43,7 +43,8 @@ Heb je het originele vectorbestand van de ontwerper, vervang dan deze bestanden 
 1. Zet de foto in `assets/img/projecten/` (liefst ±1600px breed, JPG/WebP, < 400 KB).
 2. Voeg in `assets/js/projecten.js` een blok toe met `titel`, `categorie`, `plaats`, `jaar`, `tekst` en `foto`.
 
-De projecten die er nu staan zijn **voorbeelden** met een houtstructuur als placeholder.
+De foto's komen van Instagram (±512×640 px). Originele foto's van gsm of camera geven een scherper resultaat:
+vervang het bestand met dezelfde naam en verhoog het versienummer. Zonder foto toont een project een houtstructuur.
 
 ### Contactformulier
 Het formulier werkt zonder server via [Formspree](https://formspree.io) (gratis tot 50 berichten/maand):
